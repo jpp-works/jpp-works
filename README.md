@@ -10,7 +10,7 @@ Civil engineer in Porto, Portugal. I build small tools that save engineers and o
 ## Productivity
 
 - **[Open Timelogger](https://github.com/jpp-works/open-timelogger)**: logs your hours by project and shows what to invoice. [Try&nbsp;the&nbsp;demo](https://jpp-works.github.io/open-timelogger/)
-- **[Open Transcriber](https://github.com/jpp-works/open-transcriber)**: sends an assistant to your online meetings and writes the summary, decisions and tasks. [Try&nbsp;the&nbsp;demo](https://jpp-works.github.io/open-transcriber/) (on a computer)
+- **[Open Transcriber](https://github.com/jpp-works/open-transcriber)**: sends an assistant to your online meetings and writes the summary, decisions and tasks. [Try&nbsp;the&nbsp;demo](https://jpp-works.github.io/open-transcriber/)
 - **[Open Timesheet](https://github.com/jpp-works/open-timesheet)**: tracks a team's hours and shows whether each project is making money. Not actively maintained. [Try&nbsp;the&nbsp;demo](https://jpp-works.github.io/open-timesheet/)
 
 The demos open without signing up, with sample data.
